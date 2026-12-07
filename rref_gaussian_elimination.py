@@ -2,7 +2,7 @@
 # The equal function handles floating precision issue or integer modulo
 def rref(A, MOD=-1):
     N, M = len(A), len(A[0])
-    def equal(a, b): return a==b if ~MOD else abs(a-b) < 1e-5 if ~MOD
+    def equal(a, b): return a==b if ~MOD else abs(a-b) < 1e-5
     def lead(A, r):
         row = A[r]; i = 0
         while i < M and equal(row[i], 0): i += 1
